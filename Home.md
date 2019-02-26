@@ -2,9 +2,9 @@ Welcome to the AudioCaelum wiki!
 * [Live Demo!](http://example.com/)
 
 ### Documentation 
-* [Read Me](https://github.com/gflujan/AudioCaelum/blob/master/README.md)
-* [MVP List](https://github.com/gflujan/AudioCaelum/blob/master/documentation/mvp_list.txt)
-* [Schema](https://github.com/gflujan/AudioCaelum/blob/master/documentation/schema.md)
-* [Sample State](https://github.com/gflujan/AudioCaelum/blob/master/documentation/sample_state.md)
-* [Frontend Routes & Components](https://github.com/gflujan/AudioCaelum/blob/master/documentation/frontend_routes.md)
-* [Backend Routes](https://github.com/gflujan/AudioCaelum/blob/master/documentation/backend_routes.md)
+* [Read Me](https://github.com/gflujan/AudioCaelum/wiki/Read-Me)
+* [MVP List](https://github.com/gflujan/AudioCaelum/wiki/MVP-List)
+* [Schema](https://github.com/gflujan/AudioCaelum/wiki/Schema)
+* [Sample State](https://github.com/gflujan/AudioCaelum/wiki/Sample-State)
+* [Frontend Routes & Components](https://github.com/gflujan/AudioCaelum/wiki/Frontend-Routes-&-Components)
+* [Backend Routes](https://github.com/gflujan/AudioCaelum/wiki/Backend-Routes)

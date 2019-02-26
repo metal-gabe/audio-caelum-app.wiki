@@ -96,7 +96,7 @@
     login: 
       ["Username/Email does not exist", "That password doesn't match our records"], 
     playback: 
-      ["That song could not be found.", "There was an error trying to play that song.""], 
+      ["That song could not be found.", "There was an error trying to play that song."], 
   }, 
   session: { currentUserId: 17 } 
 } 

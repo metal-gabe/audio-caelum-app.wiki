@@ -33,3 +33,8 @@ AudioCaelum is a your spot to find major name artists, as well as local, unsigne
     * Adequate styling 
     * Smooth, bug-free navigation 
     * Adequate and appropriate seeds to demonstrate the feature 
+
+### Bonus Features (to be implemented at a later date) 
+* Wave Forms 
+* Playlists 
+* Likes 

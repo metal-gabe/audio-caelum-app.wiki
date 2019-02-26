@@ -10,13 +10,11 @@
 | `password_digest` | string    | not null, unique          |
 | `session_token`   | string    | not null, indexed, unique |
 
-### `ARTISTS` 
-
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `username`    | string    | not null, indexed     |
-| `user_id`     | integer   | not null, foreign key |
+Associations: 
+* has_many :songs 
+* has_many :follows 
+  * has_many :followers through: :follows 
+* has_many :playlists (**bonus**) 
 
 ### `SONGS` 
 
@@ -27,28 +25,35 @@
 | `artist_id`    | integer   | not null, foreign key |
 | `album_id`     | integer   | not null, foreign key |
 
+Associations: 
+* belongs_to :user 
+* has_many :comments 
+* has_one :album (**bonus**) 
+
 ### `COMMENTS` 
 
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| `id`           | integer   | not null, primary key |
-| `body`         | text      | not null              |
-| `author_id`    | integer   | not null, foreign key |
-| `comment_id`   | integer   | not null, foreign key |
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `body`      | text      | not null              |
+| `author_id` | integer   | not null, foreign key |
+| `song_id`   | integer   | not null, foreign key |
 
-### `FOLLOWS` 
+Associations: 
+* belongs_to :song 
+* has_one :author 
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `user_id`     | integer   | not null, indexed, foreign key |
+### `FOLLOWS (joins table)` 
 
-### `FOLLOWERS` 
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `follows_id`   | integer   | not null, indexed, foreign key |
+| `followers_id` | integer   | not null, indexed, foreign key |
 
-| column name     | data type | details                        |
-|-----------------|-----------|--------------------------------|
-| `id`            | integer   | not null, primary key          |
-| `user_id`       | integer   | not null, indexed, foreign key |
+Associations: 
+* has_many :follows 
+* has_many :followers 
 
 ### `ALBUMS (bonus)` 
 
@@ -58,12 +63,20 @@
 | `name`      | string    | not null              |
 | `song_id`   | integer   | not null, foreign key |
 
-### `SONG LIKES (bonus)` 
+Associations: 
+* has_many :songs 
+
+### `SONG LIKES (joins table) (bonus)` 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `song_id`   | integer   | not null, foreign key |
+| `user_id`   | integer   | not null, foreign key |
+
+Associations: 
+* belongs_to :song 
+* has_one :user 
 
 ### `PLAYS (bonus)` 
 
@@ -72,10 +85,17 @@
 | `id`        | integer   | not null, primary key |
 | `song_id`   | integer   | not null, foreign key |
 
+Associations: 
+* belongs_to :song 
+
 ### `REPOSTS (bonus)` 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
-| `user_id`   | integer   | not null, foreign key |
 | `song_id`   | integer   | not null, foreign key |
+| `user_id`   | integer   | not null, foreign key |
+
+Associations: 
+* belongs_to :song 
+* has_one :user 

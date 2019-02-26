@@ -57,10 +57,6 @@ Root
 * `/upload` 
   - NavBanner 
   - Player (if initiated) 
-* `/logout` 
-  - NavBanner 
-  - MobileApps 
-  - Player (if initiated) 
 * `/pro{?ref=t000}` (**BONUS**) 
   - PremiumForm 
 * `/search?q=:searchTerm` (**BONUS**) 

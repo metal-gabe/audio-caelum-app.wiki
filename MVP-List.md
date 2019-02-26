@@ -1,5 +1,7 @@
 # Gabriel Lujan - Fullstack Project: AudioCaelum (MVP List) 
 
+AudioCaelum is a your spot to find major name artists, as well as local, unsigned talent. Find your sonic heaven here!
+
 1. New account creation, login, and guest/demo login 
 2. A production README 
 3. Hosting on Heroku 

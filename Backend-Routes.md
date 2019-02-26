@@ -19,11 +19,6 @@
   * `DELETE /api/session` 
     * log out 
 
-* `artists` 
-  * `GET /api/artists` 
-    * this would filter based on search results and return the list of artists 
-    * (not sure that I need this, artists are just users) 
-
 * `songs` 
   * `GET /api/songs/:id` 
     * read/show user song 

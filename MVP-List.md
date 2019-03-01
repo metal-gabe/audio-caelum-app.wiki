@@ -21,7 +21,7 @@ AudioCaelum is a your spot to find major name artists, as well as local, unsigne
     * Adequate styling 
     * Smooth, bug-free navigation 
     * Adequate and appropriate seeds to demonstrate the feature 
-    * Completion of this feature provides more content for the ende users to enjoy. 
+    * Completion of this feature provides more content for the end users to enjoy. 
 
 5. Playing songs w/ progress bar w/ continuous play 
     * **_Estimated completion time: 2 days_** 

@@ -18,8 +18,6 @@
         username: 'young1', 
         email: 'spidey@avengers.com', 
       }, 
-    }, 
-    artists: { 
       53: { 
         id: 53, 
         name: 'Dethklok', 

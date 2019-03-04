@@ -1,5 +1,5 @@
 Welcome to the AudioCaelum wiki!
-* [Live Demo!](http://example.com/)
+* [Live Demo!](http://gfl-audio-caelum.herokuapp.com/)
 
 ### Documentation 
 * [Read Me](https://github.com/gflujan/AudioCaelum/wiki/Read-Me)
